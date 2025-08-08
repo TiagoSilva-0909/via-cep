@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aprendendo API</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+    
+    <div class="container">
+    <h1>Consulta CEP</h1>
+    <form id="cepForm">
+      <input
+        type="text"
+        id="cepInput"
+        name="cep"
+        maxlength="8"
+        placeholder="Digite seu CEP (ex: 01001000)"
+        required
+        pattern="\d{8}"
+        title="Digite exatamente 8 números"
+      />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <div class="error" id="errorMsg"></div>
+
+    <div class="result" id="result">
+      <p>Rua: <span id="rua"></span></p>
+      <p>Bairro: <span id="bairro"></span></p>
+      <p>Cidade: <span id="cidade"></span></p>
+      <p>Estado: <span id="estado"></span></p>
+    </div>
+  </div>
+
+
+
+
+
+<script src="js.js"></script>
+
+</body>
+</html>
